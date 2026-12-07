@@ -215,24 +215,22 @@ body.dark {
         flex-direction: column;
         text-align: center;
     }
-
     nav {
         flex-direction: column;
         gap: 8px;
     }
-
+    .hero h2{
+        font-size: 28px;
+    }
     .hero img {
         margin-top: 20px;
     }
-
     .projects, .skill-list {
         grid-template-columns: 1fr;
     }
-
     section {
         padding: 30px 5%;
     }
-
     table {
         font-size: 13px;
     }
