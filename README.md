@@ -7,7 +7,8 @@
 This is my personal portfolio website created using HTML, CSS and JavaScript. It showcases my education, skills, projects and contact details.
 
 ## About Me
-My name is Chandrika. I am a Computer Science Engineering student at RGUKT. I am interested in programming, web development and learning new technologies.
+Hi, I'm Chandrika, a CSE student at RGUKT.
+**Student ID:**N230629
 
 ## Technologies Used
 - HTML5
