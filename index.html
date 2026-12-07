@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chandrika | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header id="top">
+    <h1>Chandrika</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<main>
+    <section id="home" class="hero">
+        <div>
+            <p id="greeting"></p>
+            <h2>Hello, I'm Chandrika</h2>
+            <h3>CSE Student at RGUKT</h3>
+            <p>I love learning technology, developing websites and exploring new ideas.</p>
+            <a href="#about" class="btn">Know More</a>
+        </div>
+        <img src="images\profile.jpg.jpeg" alt="Chandrika's photo">
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a Computer Science Engineering student at RGUKT. I enjoy learning programming and creating useful projects.</p>
+        <h3>My Interests</h3>
+        <ul>
+            <li>Drawing and Art</li>
+            <li>Watching Dramas</li>
+            <li>Listening to Music</li>
+            <li>Learning New Things</li>
+        </ul>
+        <h3>My Goals</h3>
+        <ol>
+            <li>Improve my programming skills</li>
+            <li>Build useful projects</li>
+            <li>Become a software developer</li>
+        </ol>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <table>
+            <caption>My Educational Details</caption>
+            <thead>
+                <tr>
+                    <th>Course</th>
+                    <th>Institute</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>B.Tech CSE</td><td>RGUKT</td><td>Currently Studying</td></tr>
+                <tr><td>PUC</td><td>RGUKT</td><td>2025</td></tr>
+                <tr><td>SSC</td><td>AP MODEL SCHOOL</td><td>2023</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <p>Skills I am currently learning:</p>
+        <ul id="skillList" class="skill-list"></ul>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="projects">
+            <article class="project-card">
+                <h3>Personal Portfolio</h3>
+                <p>A website created using HTML, CSS and JavaScript.</p>
+            </article>
+
+            <article class="project-card">
+                <h3>Java Calculator</h3>
+                <p>A Java application for performing basic calculations.</p>
+            </article>
+
+            <article class="project-card">
+                <h3>CoWork</h3>
+                <p>An idea for coordinating workers using AI.</p>
+            </article>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <p>Feel free to contact me.</p>
+
+        <form id="contactForm">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Enter your name" required>
+
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+
+            <label for="msg">Message</label>
+            <textarea id="msg" rows="5" placeholder="Write your message" required></textarea>
+
+            <button type="submit">Send Message</button>
+            <p id="formMsg"></p>
+        </form>
+
+        <p>Email: <a href="mailto:lakshmichandrika2782007@gmail.com">Contact Me</a></p>
+        <p>GitHub: <a href="https://github.com/stella2exa" target="_blank" rel="noopener">My GitHub</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/lakshmi-chandrika" target="_blank" rel="noopener">My LinkedIn</a></p>
+
+    </section>
+</main>
+
+<footer>
+    <p>&copy; <span id="year"></span> Chandrika. All Rights Reserved.</p>
+    <a href="#top">Back to Top</a>
+</footer>
+
+<button id="themeBtn">Dark Mode</button>
+<button id="topBtn">↑</button>
+
+</body>
+</html>
